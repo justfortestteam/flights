@@ -1,454 +1,454 @@
 {
- "checked_at": "2026-12-04 09:07",
+ "checked_at": "2026-12-11 14:55",
  "japan": [
+  {
+   "city": "大阪 Osaka",
+   "bag": {
+    "price": 2362,
+    "depart": "2027-01-22",
+    "return": "2027-01-26",
+    "airline": "香港航空",
+    "note": "",
+    "link": "https://kiwi.com/u/q46zrvdf4z"
+   },
+   "nobag": {
+    "price": 2045,
+    "depart": "2026-12-18",
+    "return": "2026-12-22",
+    "airline": "樂桃、HK Express",
+    "note": "兩張單程票，凌晨 01:45 起飛",
+    "link": "https://kiwi.com/u/butb9wy3xh"
+   }
+  },
   {
    "city": "沖繩 Okinawa",
    "bag": {
-    "price": 2290,
-    "depart": "2027-05-07",
-    "return": "2027-05-11",
+    "price": 2493,
+    "depart": "2027-02-19",
+    "return": "2027-02-23",
     "airline": "香港航空",
-    "note": "",
-    "link": "https://kiwi.com/u/jqq553yr6q"
+    "note": "兩張單程票",
+    "link": "https://kiwi.com/u/gk6fzwr3v5"
    },
    "nobag": {
-    "price": 2072,
-    "depart": "2027-01-14",
+    "price": 1904,
+    "depart": "2027-01-15",
     "return": "2027-01-17",
-    "airline": "HK Express",
+    "airline": "HK Express、大灣區航空",
     "note": "兩張單程票",
-    "link": "https://kiwi.com/u/hz9dgy9xt9"
+    "link": "https://kiwi.com/u/fqw2dppdct"
    }
   },
   {
    "city": "福岡 Fukuoka",
    "bag": {
-    "price": 2804,
-    "depart": "2027-02-19",
-    "return": "2027-02-23",
+    "price": 2802,
+    "depart": "2027-01-21",
+    "return": "2027-01-25",
     "airline": "香港航空",
     "note": "",
-    "link": "https://kiwi.com/u/d2k2k92z7h"
+    "link": "https://kiwi.com/u/xrhvm5y77q"
    },
    "nobag": {
-    "price": 1833,
-    "depart": "2027-02-18",
-    "return": "2027-02-22",
+    "price": 1845,
+    "depart": "2027-02-26",
+    "return": "2027-03-02",
     "airline": "HK Express",
     "note": "兩張單程票",
-    "link": "https://kiwi.com/u/8j7krqp3zj"
-   }
-  },
-  {
-   "city": "大阪 Osaka",
-   "bag": {
-    "price": 3068,
-    "depart": "2027-01-08",
-    "return": "2027-01-11",
-    "airline": "香港航空",
-    "note": "",
-    "link": "https://kiwi.com/u/qdc63u4x9m"
-   },
-   "nobag": {
-    "price": 2150,
-    "depart": "2027-03-05",
-    "return": "2027-03-09",
-    "airline": "HK Express / 樂桃",
-    "note": "兩張單程票",
-    "link": "https://kiwi.com/u/nc7xg8hcx2"
+    "link": "https://kiwi.com/u/fjcxkkwy92"
    }
   },
   {
    "city": "東京 Tokyo",
    "bag": {
-    "price": 3579,
-    "depart": "2027-02-19",
-    "return": "2027-02-22",
+    "price": 2987,
+    "depart": "2027-04-16",
+    "return": "2027-04-19",
     "airline": "香港航空",
-    "note": "兩張單程票",
-    "link": "https://kiwi.com/u/y7x8t768kb"
+    "note": "凌晨 02:35 起飛",
+    "link": "https://kiwi.com/u/vqtbsntqr4"
    },
    "nobag": {
-    "price": 2268,
-    "depart": "2027-03-04",
-    "return": "2027-03-07",
-    "airline": "HK Express / 捷星日本",
-    "note": "兩張單程票",
-    "link": "https://kiwi.com/u/yh3wsnt9xk"
-   }
-  },
-  {
-   "city": "名古屋 Nagoya",
-   "bag": {
-    "price": 4316,
-    "depart": "2027-01-07",
-    "return": "2027-01-11",
-    "airline": "國泰",
-    "note": "",
-    "link": "https://kiwi.com/u/svzz24jx7j"
-   },
-   "nobag": {
-    "price": 2487,
-    "depart": "2027-02-25",
-    "return": "2027-03-01",
+    "price": 2335,
+    "depart": "2027-02-18",
+    "return": "2027-02-22",
     "airline": "HK Express",
     "note": "兩張單程票",
-    "link": "https://kiwi.com/u/j835u36kvj"
+    "link": "https://kiwi.com/u/bwm48xjqd7"
    }
   },
   {
    "city": "仙台 Sendai",
    "bag": {
-    "price": 4450,
-    "depart": "2027-01-07",
+    "price": 4289,
+    "depart": "2027-01-09",
     "return": "2027-01-11",
     "airline": "大灣區航空",
-    "note": "兩張單程票",
-    "link": "https://kiwi.com/u/mp3jsx2vyb"
+    "note": "",
+    "link": "https://kiwi.com/u/3vwx59bhcw"
    },
    "nobag": {
-    "price": 3044,
-    "depart": "2027-05-28",
-    "return": "2027-06-01",
+    "price": 2830,
+    "depart": "2027-01-01",
+    "return": "2027-01-05",
     "airline": "HK Express",
     "note": "兩張單程票",
-    "link": "https://kiwi.com/u/38s54fccxw"
+    "link": "https://kiwi.com/u/kw95xbvn3t"
+   }
+  },
+  {
+   "city": "名古屋 Nagoya",
+   "bag": {
+    "price": 4326,
+    "depart": "2027-04-24",
+    "return": "2027-04-26",
+    "airline": "國泰",
+    "note": "",
+    "link": "https://kiwi.com/u/hwqfcfccqd"
+   },
+   "nobag": {
+    "price": 2471,
+    "depart": "2027-01-07",
+    "return": "2027-01-11",
+    "airline": "HK Express",
+    "note": "兩張單程票",
+    "link": "https://kiwi.com/u/bhjqrvznuv"
    }
   },
   {
    "city": "札幌 Sapporo",
    "bag": {
-    "price": 4840,
+    "price": 4627,
     "depart": "2027-04-10",
-    "return": "2027-04-12",
+    "return": "2027-04-13",
     "airline": "香港航空",
     "note": "",
-    "link": "https://kiwi.com/u/k764p4wrys"
+    "link": "https://kiwi.com/u/xp7gn398jd"
    },
    "nobag": {
-    "price": 4249,
-    "depart": "2027-05-27",
-    "return": "2027-05-31",
+    "price": 3983,
+    "depart": "2027-04-10",
+    "return": "2027-04-13",
     "airline": "大灣區航空",
     "note": "",
-    "link": "https://kiwi.com/u/yzqnrgn5d5"
-   }
-  },
-  {
-   "city": "廣島 Hiroshima",
-   "bag": null,
-   "nobag": {
-    "price": 2460,
-    "depart": "2027-01-02",
-    "return": "2027-01-04",
-    "airline": "HK Express",
-    "note": "兩張單程票",
-    "link": "https://kiwi.com/u/m5pkdh739j"
+    "link": "https://kiwi.com/u/zu9n92bnu3"
    }
   },
   {
    "city": "高松 Takamatsu",
    "bag": null,
    "nobag": {
-    "price": 2463,
+    "price": 2451,
     "depart": "2027-02-19",
     "return": "2027-02-22",
     "airline": "HK Express",
     "note": "兩張單程票",
-    "link": "https://kiwi.com/u/kvzwbzpt5y"
+    "link": "https://kiwi.com/u/vpdr56fzwb"
    }
   },
   {
    "city": "石垣 Ishigaki",
    "bag": null,
    "nobag": {
-    "price": 2510,
-    "depart": "2027-04-10",
-    "return": "2027-04-13",
+    "price": 2454,
+    "depart": "2027-04-15",
+    "return": "2027-04-19",
     "airline": "HK Express",
     "note": "兩張單程票",
-    "link": "https://kiwi.com/u/qjfxuh2hrb"
+    "link": "https://kiwi.com/u/bkt46xzt5h"
+   }
+  },
+  {
+   "city": "廣島 Hiroshima",
+   "bag": null,
+   "nobag": {
+    "price": 2457,
+    "depart": "2027-01-02",
+    "return": "2027-01-04",
+    "airline": "HK Express",
+    "note": "兩張單程票",
+    "link": "https://kiwi.com/u/96yy68rtt9"
    }
   },
   {
    "city": "小松 Komatsu",
    "bag": null,
    "nobag": {
-    "price": 2953,
-    "depart": "2027-03-13",
-    "return": "2027-03-16",
+    "price": 2968,
+    "depart": "2027-03-06",
+    "return": "2027-03-09",
     "airline": "HK Express",
     "note": "兩張單程票",
-    "link": "https://kiwi.com/u/cccv642bv3"
+    "link": "https://kiwi.com/u/6fxvbgbjz8"
    }
   }
  ],
  "asia": [
   {
    "city": "河內 Hanoi",
-   "price": 1286,
-   "depart": "2026-12-12",
-   "return": "2026-12-15",
+   "price": 1477,
+   "depart": "2027-05-07",
+   "return": "2027-05-11",
    "airline": "太陽富國航空",
    "note": "",
-   "link": "https://kiwi.com/u/rdbgsmykzg"
-  },
-  {
-   "city": "峴港 Da Nang",
-   "price": 1576,
-   "depart": "2027-01-14",
-   "return": "2027-01-18",
-   "airline": "香港航空",
-   "note": "",
-   "link": "https://kiwi.com/u/8u7tpkwhgn"
+   "link": "https://kiwi.com/u/9gktrbsnnw"
   },
   {
    "city": "上海 Shanghai",
-   "price": 1638,
-   "depart": "2027-01-09",
-   "return": "2027-01-11",
-   "airline": "香港航空",
-   "note": "",
-   "link": "https://kiwi.com/u/xkhh5wtyuk"
-  },
-  {
-   "city": "北京 Beijing",
-   "price": 1750,
-   "depart": "2027-01-09",
-   "return": "2027-01-11",
-   "airline": "南航",
-   "note": "",
-   "link": "https://kiwi.com/u/b7rv6z6xpu"
+   "price": 1680,
+   "depart": "2027-02-27",
+   "return": "2027-03-02",
+   "airline": "國泰、吉祥航空",
+   "note": "兩張單程票",
+   "link": "https://kiwi.com/u/7csfudxckt"
   },
   {
    "city": "台北 Taipei",
-   "price": 1842,
-   "depart": "2027-02-27",
-   "return": "2027-03-01",
+   "price": 1851,
+   "depart": "2027-01-02",
+   "return": "2027-01-04",
    "airline": "香港航空",
    "note": "",
-   "link": "https://kiwi.com/u/xdgd83v9dq"
+   "link": "https://kiwi.com/u/qupkk47ffp"
+  },
+  {
+   "city": "胡志明市 Ho Chi Minh City",
+   "price": 1989,
+   "depart": "2027-04-23",
+   "return": "2027-04-27",
+   "airline": "越捷",
+   "note": "兩張單程票",
+   "link": "https://kiwi.com/u/6zfvhcsmb7"
+  },
+  {
+   "city": "北京 Beijing",
+   "price": 1992,
+   "depart": "2027-01-01",
+   "return": "2027-01-05",
+   "airline": "香港航空",
+   "note": "",
+   "link": "https://kiwi.com/u/5k2qtbfj52"
   },
   {
    "city": "高雄 Kaohsiung",
-   "price": 2018,
+   "price": 2009,
    "depart": "2027-01-16",
    "return": "2027-01-18",
    "airline": "國泰",
    "note": "",
-   "link": "https://kiwi.com/u/txtyutwc8h"
-  },
-  {
-   "city": "胡志明市 Ho Chi Minh City",
-   "price": 2079,
-   "depart": "2026-12-12",
-   "return": "2026-12-14",
-   "airline": "越捷",
-   "note": "兩張單程票",
-   "link": "https://kiwi.com/u/rybbd584n7"
+   "link": "https://kiwi.com/u/hnu7gqyk68"
   },
   {
    "city": "曼谷 Bangkok",
-   "price": 2103,
-   "depart": "2026-12-19",
-   "return": "2026-12-22",
+   "price": 2182,
+   "depart": "2027-01-15",
+   "return": "2027-01-17",
    "airline": "香港航空",
    "note": "凌晨 01:55 起飛",
-   "link": "https://kiwi.com/u/w3skx2k5dy"
+   "link": "https://kiwi.com/u/gmz3bvkhnz"
   },
   {
-   "city": "馬尼拉 Manila",
-   "price": 2139,
-   "depart": "2027-02-20",
-   "return": "2027-02-23",
+   "city": "宿霧 Cebu",
+   "price": 2267,
+   "depart": "2027-03-11",
+   "return": "2027-03-15",
    "airline": "宿霧太平洋",
-   "note": "",
-   "link": "https://kiwi.com/u/7fsqfx4htr"
+   "note": "兩張單程票",
+   "link": "https://kiwi.com/u/g7nzr2hyp7"
   },
   {
    "city": "金邊 Phnom Penh",
-   "price": 2233,
-   "depart": "2027-01-23",
-   "return": "2027-01-26",
+   "price": 2279,
+   "depart": "2027-03-04",
+   "return": "2027-03-07",
    "airline": "柬埔寨航空",
    "note": "",
-   "link": "https://kiwi.com/u/n9rx6xtgk5"
+   "link": "https://kiwi.com/u/k66h3mw667"
+  },
+  {
+   "city": "大阪 Osaka",
+   "price": 2362,
+   "depart": "2027-01-22",
+   "return": "2027-01-26",
+   "airline": "香港航空",
+   "note": "",
+   "link": "https://kiwi.com/u/h3q9t8fzsm"
   }
  ],
  "world": [
   {
    "city": "墨爾本 Melbourne",
-   "price": 4969,
-   "depart": "2026-12-05",
-   "return": "2026-12-14",
-   "airline": "海南航空",
-   "note": "",
-   "stops": "經海口轉機",
-   "link": "https://kiwi.com/u/qx7ywghk8c"
-  },
-  {
-   "city": "赫爾辛基 Helsinki",
-   "price": 5528,
-   "depart": "2027-02-27",
+   "price": 5040,
+   "depart": "2027-02-26",
    "return": "2027-03-07",
-   "airline": "南航",
-   "note": "兩張單程票",
-   "stops": "經北京轉機",
-   "link": "https://kiwi.com/u/rh3byr32sf"
+   "airline": "宿霧太平洋、海南航空",
+   "note": "兩張單程票，凌晨 02:40 起飛",
+   "link": "https://kiwi.com/u/p658gdrc93",
+   "stops": "去程經馬尼拉、回程經海口"
   },
   {
-   "city": "馬德里 Madrid",
-   "price": 5605,
-   "depart": "2027-02-19",
-   "return": "2027-02-28",
-   "airline": "國航 / 海南航空",
+   "city": "米蘭 Milan",
+   "price": 5310,
+   "depart": "2027-01-01",
+   "return": "2027-01-11",
+   "airline": "國航",
    "note": "兩張單程票",
-   "stops": "去程經北京、回程經重慶",
-   "link": "https://kiwi.com/u/345gt483f5"
+   "link": "https://kiwi.com/u/g6hkn6u52c",
+   "stops": "經成都轉機"
   },
   {
-   "city": "悉尼 Sydney",
-   "price": 5801,
-   "depart": "2026-12-11",
-   "return": "2026-12-21",
-   "airline": "海南航空",
-   "note": "",
-   "stops": "經海口轉機",
-   "link": "https://kiwi.com/u/vrr3mzd9nd"
+   "city": "伊斯坦堡 Istanbul",
+   "price": 5398,
+   "depart": "2027-01-15",
+   "return": "2027-01-24",
+   "airline": "南航、國航",
+   "note": "兩張單程票",
+   "link": "https://kiwi.com/u/vrmmmm8r4n",
+   "stops": "經北京轉機"
   },
   {
    "city": "羅馬 Rome",
-   "price": 5860,
+   "price": 5421,
    "depart": "2027-01-01",
-   "return": "2027-01-11",
-   "airline": "國航 / 海南航空",
+   "return": "2027-01-10",
+   "airline": "國航",
    "note": "兩張單程票",
-   "stops": "去程經北京、回程經重慶",
-   "link": "https://kiwi.com/u/hqqupt53qx"
+   "link": "https://kiwi.com/u/x8xyb4zuth",
+   "stops": "經北京轉機"
   },
   {
-   "city": "阿姆斯特丹 Amsterdam",
-   "price": 6073,
-   "depart": "2026-12-26",
-   "return": "2027-01-03",
+   "city": "赫爾辛基 Helsinki",
+   "price": 5506,
+   "depart": "2027-02-20",
+   "return": "2027-02-28",
    "airline": "南航",
    "note": "兩張單程票",
-   "stops": "經北京轉機",
-   "link": "https://kiwi.com/u/hkhp5q7c3m"
+   "link": "https://kiwi.com/u/m25xr7qw6j",
+   "stops": "經北京轉機"
   },
   {
-   "city": "三藩市 San Francisco",
-   "price": 6191,
-   "depart": "2027-03-12",
-   "return": "2027-03-22",
-   "airline": "Air Premia / 菲律賓航空",
+   "city": "馬德里 Madrid",
+   "price": 5588,
+   "depart": "2027-02-19",
+   "return": "2027-02-28",
+   "airline": "國航、海南航空",
    "note": "兩張單程票",
-   "stops": "去程經首爾、回程經馬尼拉",
-   "link": "https://kiwi.com/u/fyyp98qvch"
+   "link": "https://kiwi.com/u/jbwzkqkxsz",
+   "stops": "去程經北京、回程經重慶"
   },
   {
    "city": "倫敦 London",
-   "price": 6225,
-   "depart": "2027-03-05",
-   "return": "2027-03-15",
-   "airline": "國航",
+   "price": 5709,
+   "depart": "2027-02-26",
+   "return": "2027-03-08",
+   "airline": "南航",
    "note": "兩張單程票",
-   "stops": "經北京轉機",
-   "link": "https://kiwi.com/u/brzqgjmsnm"
+   "link": "https://kiwi.com/u/qncd9knddq",
+   "stops": "經北京轉機"
   },
   {
    "city": "法蘭克福 Frankfurt",
-   "price": 6315,
-   "depart": "2026-12-25",
-   "return": "2027-01-04",
-   "airline": "國航 / 國泰",
+   "price": 5757,
+   "depart": "2027-01-15",
+   "return": "2027-01-25",
+   "airline": "國航",
    "note": "兩張單程票",
-   "stops": "去程經北京、回程經上海",
-   "link": "https://kiwi.com/u/st8tfptnxh"
+   "link": "https://kiwi.com/u/d9k7cbrg4k",
+   "stops": "經北京轉機"
   },
   {
-   "city": "慕尼黑 Munich",
-   "price": 6378,
-   "depart": "2027-03-05",
-   "return": "2027-03-14",
-   "airline": "國航 / 國泰",
+   "city": "悉尼 Sydney",
+   "price": 6002,
+   "depart": "2027-02-27",
+   "return": "2027-03-08",
+   "airline": "酷航、香港航空",
    "note": "兩張單程票",
-   "stops": "去程經北京、回程經上海",
-   "link": "https://kiwi.com/u/dhtfdbwncv"
+   "link": "https://kiwi.com/u/2hsk962mj5",
+   "stops": "去程經新加坡、回程直航"
+  },
+  {
+   "city": "哥本哈根 Copenhagen",
+   "price": 6061,
+   "depart": "2027-01-01",
+   "return": "2027-01-11",
+   "airline": "國航",
+   "note": "兩張單程票",
+   "link": "https://kiwi.com/u/c93pkbc8z8",
+   "stops": "經北京轉機"
   }
  ],
  "hk_airlines": [
   {
-   "city": "台北 Taipei",
-   "options": {
-    "CX": {
-     "price": 2615,
-     "depart": "2027-05-20",
-     "return": "2027-05-23",
-     "out": "CX408 22:50",
-     "in": "CX469 22:25",
-     "note": "",
-     "link": "https://kiwi.com/u/w8prpvy8py"
-    },
-    "HX": {
-     "price": 1842,
-     "depart": "2027-02-27",
-     "return": "2027-03-01",
-     "out": "HX282 18:50",
-     "in": "HX283 21:40",
-     "note": "",
-     "link": "https://kiwi.com/u/xdgd83v9dq"
-    },
-    "HB": {
-     "price": 2361,
-     "depart": "2026-12-12",
-     "return": "2026-12-15",
-     "out": "HB704 18:45",
-     "in": "HB703 11:35",
-     "note": "兩張單程票",
-     "link": "https://kiwi.com/u/5c9h47k3wf"
-    },
-    "UO": {
-     "price": 1169,
-     "depart": "2027-05-20",
-     "return": "2027-05-24",
-     "out": "UO116 18:40",
-     "in": "UO113 15:20",
-     "note": "",
-     "link": "https://kiwi.com/u/rc2dq8qbc9"
-    }
-   }
-  },
-  {
    "city": "高雄 Kaohsiung",
    "options": {
     "CX": {
-     "price": 2018,
+     "price": 2009,
      "depart": "2027-01-16",
      "return": "2027-01-18",
      "out": "CX424 10:40",
      "in": "CX449 06:55",
      "note": "",
-     "link": "https://kiwi.com/u/txtyutwc8h"
+     "link": "https://kiwi.com/u/hnu7gqyk68"
     },
     "HX": {
-     "price": 2797,
-     "depart": "2027-01-08",
-     "return": "2027-01-12",
+     "price": 2829,
+     "depart": "2026-12-12",
+     "return": "2026-12-15",
      "out": "HX1846 12:15",
-     "in": "HX1849 16:40",
+     "in": "HX1845 09:15",
      "note": "",
-     "link": "https://kiwi.com/u/6pdxqvktmt"
+     "link": "https://kiwi.com/u/cr7wghvmd9"
     },
     "HB": null,
     "UO": {
-     "price": 1170,
-     "depart": "2027-01-09",
-     "return": "2027-01-12",
+     "price": 1164,
+     "depart": "2027-01-02",
+     "return": "2027-01-05",
      "out": "UO134 18:50",
      "in": "UO131 10:10",
      "note": "",
-     "link": "https://kiwi.com/u/nh2zzfufm3"
+     "link": "https://kiwi.com/u/5nbzpsj23g"
+    }
+   }
+  },
+  {
+   "city": "台北 Taipei",
+   "options": {
+    "CX": {
+     "price": 2010,
+     "depart": "2027-01-02",
+     "return": "2027-01-05",
+     "out": "CX488 08:00",
+     "in": "CX469 22:25",
+     "note": "",
+     "link": "https://kiwi.com/u/jnvkybbw78"
+    },
+    "HX": {
+     "price": 1851,
+     "depart": "2027-01-02",
+     "return": "2027-01-04",
+     "out": "HX252 09:00",
+     "in": "HX261 19:20",
+     "note": "",
+     "link": "https://kiwi.com/u/qupkk47ffp"
+    },
+    "HB": {
+     "price": 2330,
+     "depart": "2027-01-07",
+     "return": "2027-01-11",
+     "out": "HB702 08:45",
+     "in": "HB705 21:30",
+     "note": "兩張單程票",
+     "link": "https://kiwi.com/u/m38m5hc6mw"
+    },
+    "UO": {
+     "price": 1164,
+     "depart": "2027-05-27",
+     "return": "2027-05-30",
+     "out": "UO116 18:40",
+     "in": "UO113 15:20",
+     "note": "",
+     "link": "https://kiwi.com/u/v9xkb2vk55"
     }
    }
   },
@@ -459,13 +459,13 @@
     "HX": null,
     "HB": null,
     "UO": {
-     "price": 1174,
-     "depart": "2027-05-06",
-     "return": "2027-05-09",
-     "out": "UO192 07:55",
-     "in": "UO193 10:25",
+     "price": 1165,
+     "depart": "2027-01-02",
+     "return": "2027-01-05",
+     "out": "UO172 10:50",
+     "in": "UO173 13:10",
      "note": "",
-     "link": "https://kiwi.com/u/h4bndgbfv9"
+     "link": "https://kiwi.com/u/zhyhffbp93"
     }
    }
   },
@@ -473,81 +473,40 @@
    "city": "曼谷 Bangkok",
    "options": {
     "CX": {
-     "price": 3770,
-     "depart": "2027-03-12",
-     "return": "2027-03-16",
-     "out": "CX617 22:10",
-     "in": "CX702 19:15",
-     "note": "兩張單程票",
-     "link": "https://kiwi.com/u/wcrs2urk88"
+     "price": 2855,
+     "depart": "2026-12-18",
+     "return": "2026-12-21",
+     "out": "CX653 12:00",
+     "in": "CX752 07:30",
+     "note": "",
+     "link": "https://kiwi.com/u/xvw84quhzj"
     },
     "HX": {
-     "price": 2103,
-     "depart": "2026-12-19",
-     "return": "2026-12-22",
-     "out": "HX767 23:35",
+     "price": 2182,
+     "depart": "2027-01-15",
+     "return": "2027-01-17",
+     "out": "HX765 15:50",
      "in": "HX780 01:55",
      "note": "凌晨 01:55 起飛",
-     "link": "https://kiwi.com/u/w3skx2k5dy"
+     "link": "https://kiwi.com/u/gmz3bvkhnz"
     },
     "HB": {
-     "price": 3479,
-     "depart": "2026-12-31",
-     "return": "2027-01-04",
-     "out": "HB2295 18:30",
+     "price": 2443,
+     "depart": "2027-01-01",
+     "return": "2027-01-05",
+     "out": "HB295 21:35",
      "in": "HB296 01:45",
      "note": "兩張單程票，凌晨 01:45 起飛",
-     "link": "https://kiwi.com/u/gk3c4m75mg"
+     "link": "https://kiwi.com/u/nwbxnw26p9"
     },
     "UO": {
-     "price": 1609,
-     "depart": "2027-01-28",
-     "return": "2027-01-31",
+     "price": 1596,
+     "depart": "2027-02-20",
+     "return": "2027-02-22",
      "out": "UO734 21:40",
      "in": "UO705 10:40",
      "note": "",
-     "link": "https://kiwi.com/u/5nzuwfft2g"
-    }
-   }
-  },
-  {
-   "city": "福岡 Fukuoka",
-   "options": {
-    "CX": {
-     "price": 4221,
-     "depart": "2027-04-15",
-     "return": "2027-04-19",
-     "out": "CX510 13:20",
-     "in": "CX589 16:40",
-     "note": "",
-     "link": "https://kiwi.com/u/c8rh3ks266"
-    },
-    "HX": {
-     "price": 2804,
-     "depart": "2027-02-19",
-     "return": "2027-02-23",
-     "out": "HX638 08:15",
-     "in": "HX639 13:25",
-     "note": "",
-     "link": "https://kiwi.com/u/d2k2k92z7h"
-    },
-    "HB": {
-     "price": 3645,
-     "depart": "2027-04-15",
-     "return": "2027-04-19",
-     "out": "HB308 08:30",
-     "in": "HB309 14:00",
-     "note": "",
-     "link": "https://kiwi.com/u/nxmrm36grn"
-    },
-    "UO": {
-     "price": 1833,
-     "depart": "2027-02-18",
-     "return": "2027-02-22",
-     "out": "UO638 12:55",
-     "in": "UO867 08:10",
-     "note": "",
-     "link": "https://kiwi.com/u/7ph9u2y2gq"
+     "link": "https://kiwi.com/u/h5td9k2s8m"
     }
    }
   },
@@ -555,32 +514,73 @@
    "city": "首爾 Seoul",
    "options": {
     "CX": {
-     "price": 2971,
-     "depart": "2027-01-29",
-     "return": "2027-01-31",
-     "out": "CX418 14:00",
+     "price": 2975,
+     "depart": "2027-01-15",
+     "return": "2027-01-17",
+     "out": "CX416 16:50",
      "in": "CX427 01:55",
      "note": "凌晨 01:55 起飛",
-     "link": "https://kiwi.com/u/q89h68rgy9"
+     "link": "https://kiwi.com/u/bt4dqyzqms"
     },
     "HX": {
-     "price": 2505,
-     "depart": "2027-01-14",
-     "return": "2027-01-17",
-     "out": "HX624 21:00",
-     "in": "HX625 02:35",
-     "note": "凌晨 02:35 起飛",
-     "link": "https://kiwi.com/u/4srgyq3tw2"
+     "price": 2988,
+     "depart": "2027-02-25",
+     "return": "2027-03-01",
+     "out": "HX628 08:55",
+     "in": "HX629 14:30",
+     "note": "兩張單程票",
+     "link": "https://kiwi.com/u/2xj6phmhvj"
     },
     "HB": null,
     "UO": {
-     "price": 1863,
-     "depart": "2026-12-10",
-     "return": "2026-12-15",
-     "out": "UO614 21:05",
-     "in": "UO619 12:25",
+     "price": 1842,
+     "depart": "2027-03-12",
+     "return": "2027-03-16",
+     "out": "UO616 01:15",
+     "in": "UO631 15:45",
      "note": "",
-     "link": "https://kiwi.com/u/mm3wtkxyb6"
+     "link": "https://kiwi.com/u/5gcqprs7xx"
+    }
+   }
+  },
+  {
+   "city": "福岡 Fukuoka",
+   "options": {
+    "CX": {
+     "price": 4222,
+     "depart": "2027-01-08",
+     "return": "2027-01-10",
+     "out": "CX588 11:00",
+     "in": "CX589 16:35",
+     "note": "",
+     "link": "https://kiwi.com/u/854cpjj8yk"
+    },
+    "HX": {
+     "price": 2802,
+     "depart": "2027-01-21",
+     "return": "2027-01-25",
+     "out": "HX640 09:25",
+     "in": "HX641 14:45",
+     "note": "",
+     "link": "https://kiwi.com/u/xrhvm5y77q"
+    },
+    "HB": {
+     "price": 3681,
+     "depart": "2027-01-28",
+     "return": "2027-02-01",
+     "out": "HB308 08:30",
+     "in": "HB309 14:00",
+     "note": "兩張單程票",
+     "link": "https://kiwi.com/u/zfyxkbzwu9"
+    },
+    "UO": {
+     "price": 1845,
+     "depart": "2027-03-11",
+     "return": "2027-03-15",
+     "out": "UO638 12:55",
+     "in": "UO867 08:10",
+     "note": "",
+     "link": "https://kiwi.com/u/qwrb57864w"
     }
    }
   },
@@ -589,31 +589,31 @@
    "options": {
     "CX": null,
     "HX": {
-     "price": 2290,
-     "depart": "2027-05-07",
-     "return": "2027-05-11",
-     "out": "HX676 08:35",
-     "in": "HX659 16:10",
-     "note": "",
-     "link": "https://kiwi.com/u/jqq553yr6q"
+     "price": 2493,
+     "depart": "2027-02-19",
+     "return": "2027-02-23",
+     "out": "HX682 14:40",
+     "in": "HX679 13:50",
+     "note": "兩張單程票",
+     "link": "https://kiwi.com/u/gk6fzwr3v5"
     },
     "HB": {
-     "price": 2924,
-     "depart": "2027-01-08",
-     "return": "2027-01-10",
+     "price": 2709,
+     "depart": "2027-01-15",
+     "return": "2027-01-17",
      "out": "HB336 09:40",
      "in": "HB337 14:10",
-     "note": "",
-     "link": "https://kiwi.com/u/uv7238zn3g"
+     "note": "兩張單程票",
+     "link": "https://kiwi.com/u/byf9kng6gb"
     },
     "UO": {
-     "price": 2072,
-     "depart": "2027-01-14",
-     "return": "2027-01-17",
+     "price": 2076,
+     "depart": "2027-02-26",
+     "return": "2027-03-02",
      "out": "UO824 15:50",
      "in": "UO821 11:55",
      "note": "",
-     "link": "https://kiwi.com/u/z75b4vyp78"
+     "link": "https://kiwi.com/u/7td2xzcy4g"
     }
    }
   },
@@ -621,57 +621,81 @@
    "city": "東京 Tokyo",
    "options": {
     "CX": {
-     "price": 4247,
+     "price": 4249,
      "depart": "2027-01-08",
      "return": "2027-01-10",
      "out": "CX500 15:25",
-     "in": "CX505 18:10",
+     "in": "CX509 08:50",
      "note": "",
-     "link": "https://kiwi.com/u/m39wjczfwr"
+     "link": "https://kiwi.com/u/gj272puswy"
     },
     "HX": {
-     "price": 3579,
-     "depart": "2027-02-19",
-     "return": "2027-02-22",
-     "out": "HX610 14:15",
-     "in": "HX605 14:20",
-     "note": "兩張單程票",
-     "link": "https://kiwi.com/u/y7x8t768kb"
+     "price": 2987,
+     "depart": "2027-04-16",
+     "return": "2027-04-19",
+     "out": "HX606 02:35",
+     "in": "HX631 21:05",
+     "note": "凌晨 02:35 起飛",
+     "link": "https://kiwi.com/u/vqtbsntqr4"
     },
     "HB": {
-     "price": 4106,
-     "depart": "2027-02-26",
-     "return": "2027-03-01",
+     "price": 4187,
+     "depart": "2026-12-18",
+     "return": "2026-12-20",
      "out": "HB320 09:05",
-     "in": "HB321 15:10",
-     "note": "兩張單程票",
-     "link": "https://kiwi.com/u/p78g5x4twx"
+     "in": "HB2327 16:05",
+     "note": "",
+     "link": "https://kiwi.com/u/v7jpcnnduh"
     },
     "UO": {
-     "price": 2327,
-     "depart": "2027-02-19",
-     "return": "2027-02-23",
-     "out": "UO650 14:00",
-     "in": "UO849 15:25",
+     "price": 2339,
+     "depart": "2027-01-14",
+     "return": "2027-01-19",
+     "out": "UO628 19:55",
+     "in": "UO693 20:55",
      "note": "",
-     "link": "https://kiwi.com/u/krnfh7yjqu"
+     "link": "https://kiwi.com/u/8q99fdzs3n"
     }
    }
   },
   {
-   "city": "廣島 Hiroshima",
+   "city": "大阪 Osaka",
    "options": {
-    "CX": null,
-    "HX": null,
-    "HB": null,
-    "UO": {
-     "price": 2460,
-     "depart": "2027-01-02",
-     "return": "2027-01-04",
-     "out": "UO822 09:30",
-     "in": "UO823 14:40",
+    "CX": {
+     "price": 4281,
+     "depart": "2027-02-25",
+     "return": "2027-02-28",
+     "out": "CX598 13:20",
+     "in": "CX561 17:00",
      "note": "",
-     "link": "https://kiwi.com/u/fpg3r4wkwp"
+     "link": "https://kiwi.com/u/5kycdtrwcu"
+    },
+    "HX": {
+     "price": 2362,
+     "depart": "2027-01-22",
+     "return": "2027-01-26",
+     "out": "HX612 14:40",
+     "in": "HX617 09:50",
+     "note": "",
+     "link": "https://kiwi.com/u/2u5csb23vu"
+    },
+    "HB": {
+     "price": 3472,
+     "depart": "2027-01-22",
+     "return": "2027-01-26",
+     "out": "HB352 08:05",
+     "in": "HB353 13:30",
+     "note": "",
+     "link": "https://kiwi.com/u/dtfd9p8sg4"
+    },
+    "UO": {
+     "price": 2465,
+     "depart": "2027-03-11",
+     "return": "2027-03-15",
+     "out": "UO862 15:45",
+     "in": "UO687 14:00",
+     "note": "",
+     "link": "https://kiwi.com/u/y25pmu2d4f"
     }
    }
   },
@@ -682,79 +706,13 @@
     "HX": null,
     "HB": null,
     "UO": {
-     "price": 2463,
-     "depart": "2027-01-15",
-     "return": "2027-01-18",
+     "price": 2451,
+     "depart": "2027-02-19",
+     "return": "2027-02-22",
      "out": "UO642 09:20",
      "in": "UO643 14:30",
      "note": "",
-     "link": "https://kiwi.com/u/7kx5kr3rdt"
-    }
-   }
-  },
-  {
-   "city": "名古屋 Nagoya",
-   "options": {
-    "CX": {
-     "price": 4316,
-     "depart": "2027-01-07",
-     "return": "2027-01-11",
-     "out": "CX532 16:25",
-     "in": "CX563 09:35",
-     "note": "",
-     "link": "https://kiwi.com/u/svzz24jx7j"
-    },
-    "HX": null,
-    "HB": null,
-    "UO": {
-     "price": 2491,
-     "depart": "2027-02-19",
-     "return": "2027-02-23",
-     "out": "UO684 15:15",
-     "in": "UO685 20:40",
-     "note": "",
-     "link": "https://kiwi.com/u/4jfvs3j7yk"
-    }
-   }
-  },
-  {
-   "city": "大阪 Osaka",
-   "options": {
-    "CX": {
-     "price": 4281,
-     "depart": "2027-01-14",
-     "return": "2027-01-18",
-     "out": "CX598 13:20",
-     "in": "CX561 17:00",
-     "note": "",
-     "link": "https://kiwi.com/u/kyxzty5xmk"
-    },
-    "HX": {
-     "price": 3068,
-     "depart": "2027-01-08",
-     "return": "2027-01-11",
-     "out": "HX612 14:40",
-     "in": "HX617 09:50",
-     "note": "",
-     "link": "https://kiwi.com/u/qdc63u4x9m"
-    },
-    "HB": {
-     "price": 3611,
-     "depart": "2027-02-18",
-     "return": "2027-02-22",
-     "out": "HB352 08:05",
-     "in": "HB353 13:30",
-     "note": "兩張單程票",
-     "link": "https://kiwi.com/u/gxkwtr55w5"
-    },
-    "UO": {
-     "price": 2497,
-     "depart": "2027-01-08",
-     "return": "2027-01-12",
-     "out": "UO688 14:45",
-     "in": "UO687 14:00",
-     "note": "",
-     "link": "https://kiwi.com/u/2ufbh4n4k9"
+     "link": "https://kiwi.com/u/gq77k9dgyg"
     }
    }
   },
@@ -765,13 +723,80 @@
     "HX": null,
     "HB": null,
     "UO": {
-     "price": 2510,
-     "depart": "2027-04-10",
-     "return": "2027-04-13",
+     "price": 2454,
+     "depart": "2027-04-15",
+     "return": "2027-04-19",
      "out": "UO858 07:40",
      "in": "UO879 11:30",
      "note": "",
-     "link": "https://kiwi.com/u/r7vmrxjzkz"
+     "link": "https://kiwi.com/u/vwv3zf6986"
+    }
+   }
+  },
+  {
+   "city": "廣島 Hiroshima",
+   "options": {
+    "CX": null,
+    "HX": null,
+    "HB": null,
+    "UO": {
+     "price": 2457,
+     "depart": "2027-01-02",
+     "return": "2027-01-04",
+     "out": "UO822 09:30",
+     "in": "UO823 14:40",
+     "note": "",
+     "link": "https://kiwi.com/u/j8c7j2wxup"
+    }
+   }
+  },
+  {
+   "city": "名古屋 Nagoya",
+   "options": {
+    "CX": {
+     "price": 4326,
+     "depart": "2027-04-24",
+     "return": "2027-04-26",
+     "out": "CX532 16:15",
+     "in": "CX563 10:00",
+     "note": "",
+     "link": "https://kiwi.com/u/hwqfcfccqd"
+    },
+    "HX": null,
+    "HB": null,
+    "UO": {
+     "price": 2471,
+     "depart": "2027-01-07",
+     "return": "2027-01-11",
+     "out": "UO684 15:15",
+     "in": "UO685 20:40",
+     "note": "",
+     "link": "https://kiwi.com/u/bhjqrvznuv"
+    }
+   }
+  },
+  {
+   "city": "仙台 Sendai",
+   "options": {
+    "CX": null,
+    "HX": null,
+    "HB": {
+     "price": 4289,
+     "depart": "2027-01-09",
+     "return": "2027-01-11",
+     "out": "HB360 09:55",
+     "in": "HB361 16:20",
+     "note": "",
+     "link": "https://kiwi.com/u/jz5nguqb22"
+    },
+    "UO": {
+     "price": 2830,
+     "depart": "2027-01-01",
+     "return": "2027-01-05",
+     "out": "UO890 09:00",
+     "in": "UO891 15:00",
+     "note": "",
+     "link": "https://kiwi.com/u/34nzyh2j7z"
     }
    }
   },
@@ -782,38 +807,13 @@
     "HX": null,
     "HB": null,
     "UO": {
-     "price": 2953,
-     "depart": "2027-03-13",
-     "return": "2027-03-16",
+     "price": 2968,
+     "depart": "2027-03-06",
+     "return": "2027-03-09",
      "out": "UO814 09:30",
      "in": "UO815 14:50",
      "note": "",
-     "link": "https://kiwi.com/u/fxphr2jtx2"
-    }
-   }
-  },
-  {
-   "city": "仙台 Sendai",
-   "options": {
-    "CX": null,
-    "HX": null,
-    "HB": {
-     "price": 4450,
-     "depart": "2027-01-07",
-     "return": "2027-01-11",
-     "out": "HB360 09:55",
-     "in": "HB361 16:20",
-     "note": "兩張單程票",
-     "link": "https://kiwi.com/u/mp3jsx2vyb"
-    },
-    "UO": {
-     "price": 3044,
-     "depart": "2027-05-28",
-     "return": "2027-06-01",
-     "out": "UO896 08:00",
-     "in": "UO897 14:30",
-     "note": "",
-     "link": "https://kiwi.com/u/4tc73j5rn4"
+     "link": "https://kiwi.com/u/986p4tszgx"
     }
    }
   },
@@ -821,31 +821,31 @@
    "city": "札幌 Sapporo",
    "options": {
     "CX": {
-     "price": 5242,
-     "depart": "2027-02-19",
-     "return": "2027-02-23",
-     "out": "CX584 10:25",
-     "in": "CX581 16:05",
+     "price": 5161,
+     "depart": "2027-02-18",
+     "return": "2027-02-22",
+     "out": "CX586 12:20",
+     "in": "CX587 19:05",
      "note": "",
-     "link": "https://kiwi.com/u/xs7wygqm7c"
+     "link": "https://kiwi.com/u/hrzrw3rz85"
     },
     "HX": {
-     "price": 4840,
+     "price": 4627,
      "depart": "2027-04-10",
-     "return": "2027-04-12",
+     "return": "2027-04-13",
      "out": "HX690 08:10",
      "in": "HX691 15:25",
      "note": "",
-     "link": "https://kiwi.com/u/k764p4wrys"
+     "link": "https://kiwi.com/u/xp7gn398jd"
     },
     "HB": {
-     "price": 5029,
-     "depart": "2027-05-27",
-     "return": "2027-05-31",
+     "price": 4763,
+     "depart": "2027-04-10",
+     "return": "2027-04-13",
      "out": "HB880 09:05",
-     "in": "HB881 15:50",
+     "in": "HB881 15:40",
      "note": "",
-     "link": "https://kiwi.com/u/3qrp2n65zp"
+     "link": "https://kiwi.com/u/s6qnbjz3rj"
     },
     "UO": null
    }
